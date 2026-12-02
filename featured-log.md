@@ -226,3 +226,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-11-29: Claude Sheets (Beta Artifact Type)
 - 2026-11-30: Claude Meetings (Beta)
 - 2026-12-01: REVIEW.md (Repo-Level Code Review Configuration)
+- 2026-12-02: `claude plugin validate` (Plugin Validation Subcommand)
