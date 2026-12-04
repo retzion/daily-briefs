@@ -228,3 +228,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-01: REVIEW.md (Repo-Level Code Review Configuration)
 - 2026-12-02: `claude plugin validate` (Plugin Validation Subcommand)
 - 2026-12-03: `claude mcp add --web` (Remote MCP → Claude.ai Connector)
+- 2026-12-04: `/claude-api harness-audit` (Agent Harness Code Auditing)
