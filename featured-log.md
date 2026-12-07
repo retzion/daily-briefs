@@ -231,3 +231,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-04: `/claude-api harness-audit` (Agent Harness Code Auditing)
 - 2026-12-05: `SendUserFile` Tool (In-Session File Delivery)
 - 2026-12-06: Background Skill Execution (v2.1.337)
+- 2026-12-07: Slash Command Argument Tab Completion
