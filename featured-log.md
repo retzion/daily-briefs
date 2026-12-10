@@ -234,3 +234,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-07: Slash Command Argument Tab Completion
 - 2026-12-08: `/autocompact` Threshold Configuration
 - 2026-12-09: Anthropic Terraform Provider (`terraform-provider-anthropic`)
+- 2026-12-10: AOT-Compiled Binaries (v2.1.339)
