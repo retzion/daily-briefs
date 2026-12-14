@@ -238,3 +238,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-11: Claude Ship (PR Steward & Approvals)
 - 2026-12-12: Claude Managed Agents for Amazon Bedrock (Public Preview)
 - 2026-12-13: Async Tools (Messages API)
+- 2026-12-14: `/changelog` Command (Searchable In-Session Release Notes)
