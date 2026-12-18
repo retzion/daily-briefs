@@ -242,3 +242,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-15: iPhone Widget Builder (`anthropic-skills:iphone-widget-builder`)
 - 2026-12-16: Plugins API GA (General Availability)
 - 2026-12-17: MCP Event Subscriptions (Beta)
+- 2026-12-18: Android Widget Builder (`anthropic-skills:android-widget-builder`)
