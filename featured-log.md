@@ -244,3 +244,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-17: MCP Event Subscriptions (Beta)
 - 2026-12-18: Android Widget Builder (`anthropic-skills:android-widget-builder`)
 - 2026-12-19: `sandbox.allowNewRepositories` (macOS Sandbox Setting)
+- 2026-12-20: Voice Conversations in Claude Code (Beta)
