@@ -246,3 +246,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-19: `sandbox.allowNewRepositories` (macOS Sandbox Setting)
 - 2026-12-20: Voice Conversations in Claude Code (Beta)
 - 2026-12-21: `/eval-builder` (Code Review Evaluation Builder)
+- 2026-12-22: `artifact-design` Skill (Artifact Page Design Contract)
