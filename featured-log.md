@@ -250,3 +250,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-23: `/desktop` Command (Session Handoff to Desktop App)
 - 2026-12-24: Thinking Titles (API Beta)
 - 2026-12-25: Project-to-Project Messaging (Claude Beta)
+- 2026-12-26: `sandbox.filesystem.ask` Setting (Sandbox Path Approval Prompts)
