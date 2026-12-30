@@ -254,3 +254,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-27: Artifact Folders (organize artifacts into named folders)
 - 2026-12-28: Claude Opus 5.6 & Sonnet 5.6 (new model family with improved agentic coding)
 - 2026-12-29: Admin API IP Allowlist Management
+- 2026-12-30: `anthropic-skills:docs` (Collaborative Document Skill)
