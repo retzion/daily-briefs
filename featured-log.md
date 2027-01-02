@@ -257,3 +257,4 @@ This file tracks which tools and skills have been featured in daily briefs to av
 - 2026-12-30: `anthropic-skills:docs` (Collaborative Document Skill)
 - 2026-12-31: `anthropic-skills:artifact-emulator` (Artifact Emulator)
 - 2027-01-01: `/code-review --stack` (Stacked Branch Review)
+- 2027-01-02: `update-config` Skill (Settings & Hooks Configuration)
